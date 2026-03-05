@@ -11,11 +11,29 @@ function moveDodgerLeft() {
 }
 
 function moveDodgerRight() {
-  const leftNumbers = dodger.style.left.replace("px", "");
-  const left = parseInt(leftNumbers, 10);
+  const rightNumbers = dodger.style.left.replace("px", "");
+  const right = parseInt(rightNumbers, 10);
 
-  if (left > 0) {
-    dodger.style.left = `${left + 1}px`;
+  if (right > 0) {
+    dodger.style.left = `${right + 1}px`;
+  }
+}
+
+function moveDodgerUp() {
+  const bottomNumbers = dodger.style.bottom.replace("px", "");
+  const bottom = parseInt(bottomNumbers);
+
+  if (bottom > 0) {
+    dodger.style.bottom = `${bottom + 1}px`;
+  }
+}
+
+function moveDodgerDown() {
+  const bottomNumbers = dodger.style.bottom.replace("px", "");
+  const bottom = parseInt(bottomNumbers);
+
+  if (bottom > 0) {
+    dodger.style.bottom = `${bottom - 1}px`;
   }
 }
 
@@ -27,14 +45,12 @@ document.addEventListener("keydown", function (e) {
   if (e.key === "ArrowRight") {
     moveDodgerRight();
   }
-  
-  if (e.key === "ArrowUp") {
-    console.log("down check");
 
+  if (e.key === "ArrowUp") {
+    moveDodgerUp();
   }
 
   if (e.key === "ArrowDown") {
-    console.log("down check");
-    
+    moveDodgerDown();
   }
 });
