@@ -53,3 +53,10 @@
   position: absolute;
   width: 9px;
 }
+
+.point {
+  position: absolute;
+  background-color: yellow;
+  width: 10px;
+  height: 10px;
+}
