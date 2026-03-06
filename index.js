@@ -99,7 +99,6 @@ function PlayerGetPoint() {
       dodger.style.left == point.style.left &&
       dodger.style.bottom == point.style.bottom
     ) {
-      console.log("should remove the element");
       point.remove();
     }
   });
